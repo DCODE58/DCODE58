@@ -202,7 +202,7 @@ Accessibility & WCAG
 
 [![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-dcodedevs.vercel.app-FF007F?style=for-the-badge&logoColor=white)](https://dcodedevs.vercel.app)
 &nbsp;
-[![Email](https://img.shields.io/badge/📧_EMAIL-dcodedevs@gmail.com-00FFFF?style=for-the-badge&logoColor=black)](mailto:dcodedevs@gmail.com)
+[![Email](https://img.shields.io/badge/📧_EMAIL-dthawne.proton.me-00FFFF?style=for-the-badge&logoColor=black)](mailto:dthawne.proton.me)
 &nbsp;
 [![Call](https://img.shields.io/badge/📞_CALL-+254_768_372_532-00FF88?style=for-the-badge&logo=google-voice&logoColor=black)](tel:+254768372532)
 &nbsp;
